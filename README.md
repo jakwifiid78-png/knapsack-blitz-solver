@@ -1,8 +1,6 @@
 # Knapsack Blitz Solver
 
-![License](https://img.shields.io/github/license/jakwifiid78-png/knapsack-blitz-solver)
-![Last commit](https://img.shields.io/github/last-commit/jakwifiid78-png/knapsack-blitz-solver)
-![Top language](https://img.shields.io/github/languages/top/jakwifiid78-png/knapsack-blitz-solver)
+[![make.fun](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313) [![Rank](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/jakwifiid78-png/knapsack-blitz-solver/rank.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313) [![Reward](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/jakwifiid78-png/knapsack-blitz-solver/reward.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
 
 Exact 0/1 knapsack solver in pure Python (standard library only, no network),
 built for the make.fun bounty

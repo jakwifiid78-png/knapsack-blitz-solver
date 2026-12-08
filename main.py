@@ -29,6 +29,7 @@ sys.setrecursionlimit(1_000_000)
 
 # Rough operation budgets.  Budgeted attempts that run out fall through to
 # the next exact strategy, so a bad first guess costs bounded time only.
+# (make.fun entry: exact solver, no approximation.)
 _DP_FAST = 2_000_000        # DP immediately at or below this cost
 _DP_BUDGET = 40_000_000     # DP after a failed branch-and-bound attempt
 _BNB_NODE_LIMIT = 200_000
